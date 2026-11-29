@@ -1,0 +1,6 @@
+{
+  "name": "AERIS Sky Homes",
+  "description": "An endless golden-hour architectural journey through AERIS Sky Homes—from rooftop infinity pool and private sky residences to hilltop villa and over-water pavilion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
