@@ -2,6 +2,8 @@
 
 Aeris Sky Homes is a Next.js AI Studio Applet that delivers an immersive real-estate experience powered by Google's Gemini AI. Built with Next.js 15, React 19, Tailwind CSS v4, and Framer Motion.
 
+<img width="1914" height="899" alt="image" src="https://github.com/user-attachments/assets/6a4c6440-07f7-4ed3-9e2f-aebfec06623a" />
+
 ## Tech Stack
 
 - [Next.js 15](https://nextjs.org/) — App Router, React Server Components
